@@ -1,26 +1,26 @@
 {
   "assetsByChunkName": {
-    "vendors~app-account~app-confirmation~app-order": "chunk.8a854dbabf4ee384c93f.js",
-    "vendors~app-account~app-checkout": "chunk.9cddeebb867e1feaf640.js",
-    "vendors~app-cart~app-checkout": "chunk.72d2321540d1df92d6f6.js",
+    "vendors~app-account~app-confirmation~app-order": "chunk.3a1137f7f8556615bef9.js",
+    "vendors~app-account~app-checkout": "chunk.349ce8e88567696a3ac5.js",
+    "vendors~app-cart~app-checkout": "chunk.520cd3991bf1789ef7b2.js",
     "admin": [
-      "admin.a324a99930c2eb994044.js",
-      "admin.a324a99930c2eb994044.js.map"
+      "admin.b93b16666eef0f77dc7e.js",
+      "admin.b93b16666eef0f77dc7e.js.map"
     ],
-    "app-account": "chunk.1dc12cc010964ff2eab6.js",
-    "app-checkout": "chunk.7b25cbbf39225a934fd3.js",
-    "app-confirmation": "chunk.bd82423c1fdf3fb0f9d1.js",
+    "app-account": "chunk.2302e15fe48c3c97bf2a.js",
+    "app-checkout": "chunk.10024d6a695b1a0176ef.js",
+    "app-confirmation": "chunk.1a98c4e9a84d4c4fb817.js",
     "checkout": [
-      "checkout.5d9896d2ffbc73703601.js",
-      "checkout.5d9896d2ffbc73703601.js.map"
+      "checkout.7e62e519cfef1df78cbe.js",
+      "checkout.7e62e519cfef1df78cbe.js.map"
     ],
     "storefront": [
-      "storefront.32cdc5ed0eaa281568a0.css",
-      "storefront.55e6eef2753bc5db3efd.js",
-      "storefront.32cdc5ed0eaa281568a0.css.map",
-      "storefront.55e6eef2753bc5db3efd.js.map"
+      "storefront.ec4c6f94ffff91ca51c0.css",
+      "storefront.1022af93f8459b4d7f22.js",
+      "storefront.ec4c6f94ffff91ca51c0.css.map",
+      "storefront.1022af93f8459b4d7f22.js.map"
     ],
-    "vendors~app-cart": "chunk.d2e6fd583acf1703d02e.js",
-    "vendors~app-order": "chunk.173e11848ea5ba3d15db.js"
+    "vendors~app-cart": "chunk.db3c3fd4fa9d64d0cce7.js",
+    "vendors~app-order": "chunk.18f694f32717b41c8955.js"
   }
 }

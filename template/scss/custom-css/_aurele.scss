@@ -1069,3 +1069,174 @@ div:has(> .btn.share) {
   flex: 0 0 auto;
   max-width: 2.6rem !important;
 }
+
+/* ===== Compre junto em uma fileira ===== */
+section.buy-together {
+  padding: 2rem 0 2.5rem;
+  border-top: 1px solid #ececec;
+  border-bottom: 1px solid #ececec;
+  margin: 2rem 0;
+}
+.buy-together__discount {
+  font-family: $aurele-serif;
+  font-size: 1.7rem !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .75rem;
+}
+.buy-together__discount .badge {
+  background: $aurele-ink !important;
+  font-family: $aurele-sans;
+  font-size: .72rem;
+  font-weight: 500;
+  letter-spacing: .06em;
+  padding: .35rem .6rem;
+}
+.buy-together__row {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  justify-content: center;
+  gap: 1.5rem;
+  margin: 0 !important;
+}
+.buy-together__row > [class*=col]:first-child {
+  flex: 0 1 auto !important;
+  max-width: none !important;
+  width: auto !important;
+  padding: 0 !important;
+}
+.buy-together__row > [class*=col]:first-child > .row {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  align-items: center;
+  gap: 2.4rem;
+  margin: 0 !important;
+}
+.buy-together__item {
+  flex: 0 0 210px !important;
+  max-width: 210px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  position: relative;
+}
+.buy-together__item::after {
+  content: '+' !important;
+  position: absolute !important;
+  top: 38% !important;
+  right: -1.65rem !important;
+  left: auto !important;
+  font-family: $aurele-sans;
+  font-size: 1.6rem !important;
+  font-weight: 300;
+  color: $aurele-ink;
+}
+.buy-together__item:last-child::after {
+  content: '=' !important;
+}
+.buy-together .product-card {
+  padding-bottom: .9rem !important;
+}
+.buy-together .aur-swatches,
+.buy-together .product-card__favorite {
+  display: none !important;
+}
+.buy-together .product-card__name {
+  font-size: .85rem !important;
+  margin-bottom: .3rem;
+}
+.buy-together .product-card .prices__value {
+  font-size: .95rem !important;
+}
+.buy-together .product-card .prices__installments {
+  display: none !important;
+}
+.buy-together .product-card__buy {
+  padding-top: .6rem;
+}
+.buy-together .product-card__buy .btn {
+  font-size: .8rem;
+  padding: .45rem .9rem;
+}
+.buy-together__cta {
+  flex: 0 0 auto !important;
+  max-width: none !important;
+  padding: 0 0 0 .5rem !important;
+}
+.buy-together__cta .prices {
+  display: flex;
+  flex-direction: column;
+}
+.buy-together__cta .prices__value {
+  order: 1 !important;
+  font-size: 1.9rem !important;
+}
+.buy-together__cta .prices__compare {
+  order: 0 !important;
+  font-size: .9rem !important;
+}
+.buy-together__cta .prices__value + span,
+.buy-together__cta .prices__installments {
+  order: 2 !important;
+  font-size: .8rem !important;
+}
+.buy-together__cta .btn {
+  width: 100%;
+}
+
+@media (max-width: 767px) {
+  section.buy-together {
+    padding: 1.5rem 0 2rem;
+  }
+  .buy-together__discount {
+    font-size: 1.35rem !important;
+  }
+  .buy-together__row {
+    flex-wrap: wrap !important;
+    gap: 1.25rem;
+  }
+  .buy-together__row > [class*=col]:first-child {
+    flex: 0 0 100% !important;
+  }
+  .buy-together__row > [class*=col]:first-child > .row {
+    gap: 1.6rem;
+    justify-content: center;
+  }
+  .buy-together__item {
+    flex: 1 1 0 !important;
+    max-width: 46% !important;
+  }
+  .buy-together__item::after {
+    right: -1.15rem !important;
+    font-size: 1.3rem !important;
+  }
+  .buy-together__item:last-child::after {
+    content: none !important;
+  }
+  .buy-together .product-card__name {
+    font-size: .75rem !important;
+    padding: 0 .55rem;
+  }
+  .buy-together .product-card__prices {
+    padding: 0 .55rem;
+  }
+  .buy-together .product-card__buy {
+    margin: 0 .55rem;
+  }
+  .buy-together .product-card__buy .btn {
+    font-size: .72rem;
+    padding: .4rem .6rem;
+  }
+  .buy-together__cta {
+    flex: 0 0 100% !important;
+    padding: 0 !important;
+    text-align: center;
+  }
+  .buy-together__cta .prices {
+    align-items: center;
+  }
+  .buy-together__cta .prices__value {
+    font-size: 1.6rem !important;
+  }
+}

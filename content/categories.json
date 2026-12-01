@@ -5,13 +5,20 @@
       "enabled": true
     },
     {
-      "type": "page-title",
-      "title": "Blusa"
+      "type": "page-title"
     },
     {
-      "type": "dynamic-showcase",
-      "load_more": true,
-      "sort": "views"
+      "type": "document-banner",
+      "enabled": true
+    },
+    {
+      "type": "category-retail",
+      "enabled": true,
+      "sort": "news"
+    },
+    {
+      "type": "document-description",
+      "enabled": true
     }
   ]
 }

@@ -1,0 +1,26 @@
+<% if (Array.isArray(opt.banners) && opt.banners.length) { %>
+  <section class="banners-split">
+    <% for (let i = 0; i < opt.banners.length; i++) { %>
+      <%
+      const banner = opt.banners[i]
+      if (!banner || !banner.img) continue
+      %>
+      <a class="banners-split__item" href="<%= banner.link || 'javascript:;' %>">
+        <img
+          class="banners-split__img"
+          src="<%= banner.img.startsWith('/') ? (_.assetsPrefix || '') + banner.img : banner.img %>"
+          alt="<%= banner.alt || banner.title || '' %>"
+          loading="lazy"
+          decoding="async"
+        >
+        <span class="banners-split__shade" aria-hidden="true"></span>
+        <span class="banners-split__content">
+          <% if (banner.title) { %>
+            <span class="banners-split__title"><%= banner.title %></span>
+          <% } %>
+          <span class="banners-split__btn"><%= banner.button_text || 'Ver tudo' %></span>
+        </span>
+      </a>
+    <% } %>
+  </section>
+<% } %>

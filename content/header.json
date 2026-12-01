@@ -1,32 +1,33 @@
 {
   "categories_list": {
     "featured": [
-      "/promocoes?promoções",
-      "/mais-vendidos?Mais vendidos",
-      "/xiaomi?Xiaomi",
-      "/dell?Dell",
-      "/outlet?outlet",
-      "/promo?promo",
-      "/teste?teste"
+      "/novidades?Novidades",
+      "/vestidos?Vestidos",
+      "/alfaiataria?Alfaiataria",
+      "/camisas-e-blusas?Camisas & Blusas",
+      "/trico?Tricô",
+      "/saias-e-calcas?Saias & Calças",
+      "/bolsas?Bolsas",
+      "/calcados?Calçados"
     ],
     "random": 0,
     "full_width": true
   },
-  "centralized_logo": false,
+  "centralized_logo": true,
   "marketing_stripe": {
-    "text": "Frete Grátis acima de R$ 100,00",
+    "text": "10% OFF na primeira compra com o cupom BEMVINDA10 | Frete grátis acima de R$ 1.500 | Até 3x sem juros | Primeira troca grátis",
     "link": "",
-    "background": "#000000",
-    "color": "#ffffff"
+    "background": "#141414",
+    "color": "#f7f4ef"
   },
   "alphabetical_order_submenu": false,
-  "popup": "/img/uploads/instagram-post-promocao-da-semana-desconto-progressivo-moderno-preto-e-verde-300-300-px-1-.png",
+  "popup": "",
   "search_input": true,
-  "desktop_megamenu": true,
+  "desktop_megamenu": false,
   "full_width_submenu": false,
   "contacts_stripe": {
     "pages": [],
     "phone_wpp": false,
-    "socials": true
+    "socials": false
   }
 }

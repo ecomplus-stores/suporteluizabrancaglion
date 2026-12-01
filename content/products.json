@@ -4,51 +4,24 @@
       "type": "product-block",
       "enabled": true,
       "size_guide": {
-        "image": "/img/uploads/nossas-medidas.png",
-        "title": "Guia de tamanhos "
+        "title": "Guia de tamanhos"
       }
-    },
-    {
-      "type": "offers-timer",
-      "max_hours": 24,
-      "start": "2022-11-08T17:37:30.816Z",
-      "end": "2022-11-09T17:37:30.838Z",
-      "notes": "ate dia 09",
-      "offers": [
-        "611d4d7bcfbcd97059820625"
-      ]
-    },
-    {
-      "type": "related-products",
-      "title": "Produtos relacionados"
     },
     {
       "type": "buy-together",
       "enabled": true
     },
     {
-      "type": "banner-slider",
-      "autoplay": 9000,
-      "full_width": false,
-      "slides": [
-        {
-          "start": "",
-          "end": "",
-          "img": "/img/uploads/duas-xicaras-comentarios.png"
-        }
-      ]
-    },
-    {
-      "type": "recommended-products",
-      "title": "Quem comprou este produto, também comprou:"
-    },
-    {
-      "type": "product-specifications",
-      "enabled": true
+      "type": "custom-html",
+      "html": "<div class=\"aur-acc container\"><details class=\"aur-acc__item\"><summary><i class=\"i-ruler\"></i><span>Guia de tamanhos</span></summary><div class=\"aur-acc__body\"><table class=\"aur-sizes\"><thead><tr><th>Tam.</th><th>Busto</th><th>Cintura</th><th>Quadril</th></tr></thead><tbody><tr><td>PP</td><td>80–84</td><td>62–66</td><td>88–92</td></tr><tr><td>P</td><td>85–89</td><td>67–71</td><td>93–97</td></tr><tr><td>M</td><td>90–94</td><td>72–76</td><td>98–102</td></tr><tr><td>G</td><td>95–99</td><td>77–81</td><td>103–107</td></tr><tr><td>GG</td><td>100–104</td><td>82–86</td><td>108–112</td></tr></tbody></table><p>Medidas em centímetros. Em dúvida entre dois tamanhos, escolha o maior.</p></div></details><details class=\"aur-acc__item\"><summary><i class=\"i-refresh-cw\"></i><span>Troca e devolução</span></summary><div class=\"aur-acc__body\"><p>A primeira troca é grátis em até 30 dias após o recebimento. A peça deve estar sem uso, com etiqueta e na embalagem original. Devolução com reembolso integral em até 7 dias, conforme o Código de Defesa do Consumidor.</p></div></details><details class=\"aur-acc__item\"><summary><i class=\"i-truck\"></i><span>Condições de envio</span></summary><div class=\"aur-acc__body\"><p>Enviamos para todo o Brasil. Frete grátis em compras acima de R$ 1.500. Pedidos aprovados até 14h são postados no mesmo dia útil, em embalagem presente.</p></div></details><details class=\"aur-acc__item\"><summary><i class=\"i-credit-card\"></i><span>Métodos de pagamento</span></summary><div class=\"aur-acc__body\"><p>Cartão de crédito em até 3x sem juros, Pix e boleto. Na primeira compra, use o cupom <strong>BEMVINDA10</strong> e ganhe 10% de desconto.</p></div></details></div>"
     },
     {
       "type": "product-description",
       "enabled": true
+    },
+    {
+      "type": "related-products",
+      "title": "Você também vai gostar"
     }
   ]
 }

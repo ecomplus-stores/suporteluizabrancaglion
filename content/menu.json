@@ -1,8 +1,15 @@
 {
   "sort_categories": [
-    "saia"
+    "novidades",
+    "vestidos",
+    "alfaiataria",
+    "camisas-e-blusas",
+    "trico",
+    "saias-e-calcas",
+    "bolsas",
+    "calcados"
   ],
   "phone_wpp": true,
   "socials": true,
-  "alphabetical_order": true
+  "alphabetical_order": false
 }

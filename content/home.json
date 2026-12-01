@@ -1,33 +1,80 @@
 {
-  "meta_title": "teste ",
-  "meta_description": "",
+  "meta_title": "AURÈLE · Moda feminina de alto padrão",
+  "meta_description": "Alfaiataria, vestidos, tricô e acessórios em couro. Peças atemporais, produzidas em pequenas tiragens.",
   "sections": [
     {
-      "type": "responsive-banner",
-      "img": "/img/uploads/banner_2-1-.png"
+      "type": "hero-stack",
+      "sticky": true,
+      "banners": [
+        {
+          "img": "https://images.unsplash.com/photo-1743751747067-49d618650353?w=1920&h=1080&q=75&auto=format&fit=crop",
+          "mobile_img": "https://images.unsplash.com/photo-1762605135012-56a59a059e60?w=1080&h=1920&q=75&auto=format&fit=crop",
+          "title": "Nova coleção",
+          "heading": "Verão 2027",
+          "button_text": "Descobrir",
+          "link": "/novidades",
+          "alt": "Coleção Verão 2027 AURÈLE"
+        },
+        {
+          "img": "https://images.unsplash.com/photo-1750064161409-5cc34e5f7367?w=1920&h=1080&q=75&auto=format&fit=crop",
+          "mobile_img": "https://images.unsplash.com/photo-1618037208874-021263b58d69?w=1080&h=1920&q=75&auto=format&fit=crop",
+          "title": "Para a noite",
+          "heading": "Cetim & Seda",
+          "button_text": "Ver vestidos",
+          "link": "/vestidos",
+          "alt": "Vestidos em cetim e seda"
+        },
+        {
+          "img": "https://images.unsplash.com/photo-1747817330508-315506ed9487?w=1920&h=1080&q=75&auto=format&fit=crop",
+          "mobile_img": "https://images.unsplash.com/photo-1747815065172-a3234582223e?w=1080&h=1920&q=75&auto=format&fit=crop",
+          "title": "Alfaiataria",
+          "heading": "Feita para durar",
+          "button_text": "Ver alfaiataria",
+          "link": "/alfaiataria",
+          "alt": "Alfaiataria AURÈLE"
+        }
+      ]
     },
     {
       "type": "info-bar",
       "enabled": true
     },
     {
-      "type": "custom-html",
-      "html": "   <div class=\"container\">\n        <div class=\"row\">\n            <div class=\"col-12 col-sm-12 col-md-6 col-lg-6\" style=\"margin-top:15px\">\n                <a href=\"/rodizios-rodas-e-rodinhas\">\n                    <img src=\"/img/uploads/rodinhas-mini-banner-homepage-desicon.jpg\" class=\"card-img-top\"\n                        alt=\"Rodinhas e rodízios para móveis\"></a>\n            </div>\n            <div class=\"col-12 col-sm-12 col-md-6 col-lg-6\" style=\"margin-top:15px\">\n                <a href=\"/prateleiras\">\n                    <img src=\"/img/uploads/suportes-prateleira-mini-banner-homepage-desicon.jpg\" class=\"card-img-top\"\n                        alt=\"Prateleiras e suportes para prateleiras\"></a>\n            </div>\n        </div>\n     \n       <div class=\"row\">\n              <div class=\"col-12 col-sm-12 col-md-6 col-lg-6\" style=\"margin-top:15px\">\n                  <a href=\"/silicones-colas-quimicos\">\n                      <img src=\"/img/uploads/cola-vedante-mini-banner-homepage-desicon.jpg\" class=\"card-img-top\"\n                          alt=\"Colas, tintas e vedantes\"></a>\n              </div>\n              <div class=\"col-12 col-sm-12 col-md-6 col-lg-6\" style=\"margin-top:15px\">\n                  <a href=\"/acessorios-para-moveis\">\n                      <img src=\"/img/uploads/acessorio-moveis-mini-banner-homepage-desicon.jpg\" class=\"card-img-top\"\n                          alt=\"Acessórios para móveis, puxadores e pistões\"></a>\n              </div>\n          </div>\n    </div>"
+      "type": "collection-shelf",
+      "title": "Novidades",
+      "link": "/novidades",
+      "shuffle": false,
+      "limit": 12,
+      "page": 1,
+      "collection_id": "6b0edff2568e83312566ffc4:categories:Novidades:/novidades"
     },
     {
-      "type": "dynamic-showcase",
-      "load_more": false,
-      "sort": "news"
+      "type": "banners-split",
+      "banners": [
+        {
+          "img": "https://images.unsplash.com/photo-1623580674393-edf6eb7090f8?w=900&h=1350&q=75&auto=format&fit=crop",
+          "title": "Vestidos",
+          "button_text": "Ver tudo",
+          "link": "/vestidos",
+          "alt": "Vestidos AURÈLE"
+        },
+        {
+          "img": "https://images.unsplash.com/photo-1779400202564-ac01487e35e7?w=900&h=1350&q=75&auto=format&fit=crop",
+          "title": "Alfaiataria",
+          "button_text": "Ver tudo",
+          "link": "/alfaiataria",
+          "alt": "Alfaiataria AURÈLE"
+        }
+      ]
     },
     {
       "type": "collection-shelf",
+      "title": "Mais desejados",
+      "link": "/search",
+      "sort": "sales",
       "shuffle": false,
       "limit": 12,
       "page": 1
-    },
-    {
-      "type": "custom-html",
-      "html": "<h4 class=\"products-carousel__title\"><span>Dicas da Desicon</span></h4>\n<div class=\"container\">\n  <div class=\"row\">\n    \n    <div class=\"col-12 col-sm-12 col-md-4 col-lg-4\">\n      <div class=\"card\">\n        <a href=\"/posts/como-escolher-seu-suporte-para-vidro\">\n          <img src=\"/img/uploads/capa-blog-prateleiras-de-vidro-690x690px.png\" class=\"card-img-top\" alt=\"Como escolher seu suporte para Vidro\"></a>\n        <div class=\"card-body\">\n          <span class=\"blog-post-date d-none\"></span>\n          <h5 class=\"card-title\">\n            <a href=\"/posts/como-escolher-seu-suporte-para-vidro\">Como escolher seu suporte para Vidro</a>\n          </h5>\n        </div>\n      </div>\n    </div>\n    \n    <div class=\"col-12 col-sm-12 col-md-4 col-lg-4\">\n      <div class=\"card\">\n        <a href=\"/posts/rodinhas-e-rodizios-para-moveis-escolha-o-modelo-ideal\">\n          <img src=\"/img/uploads/capa-blog-rodinhas-e-rodizios-690x690px.avif\" class=\"card-img-top\" alt=\"Rodinhas e Rodízios para móveis | Escolha o modelo ideal!\"></a>\n        <div class=\"card-body\">\n          <span class=\"blog-post-date d-none\"></span>\n          <h5 class=\"card-title\">\n            <a href=\"/posts/rodinhas-e-rodizios-para-moveis-escolha-o-modelo-ideal\">Rodinhas e Rodízios para móveis | Escolha o modelo ideal!</a>\n          </h5>\n        </div>\n      </div>\n    </div>\n    \n    <div class=\"col-12 col-sm-12 col-md-4 col-lg-4\">\n      <div class=\"card\">\n        <a href=\"/posts/suporte-para-prateleira-mao-francesa\">\n          <img src=\"/img/uploads/capa-blog-mao-francesa-690x690px.png\" class=\"card-img-top\" alt=\"Suportes para Prateleira Mão Francesa\"></a>\n        <div class=\"card-body\">\n          <span class=\"blog-post-date d-none\"></span>\n          <h5 class=\"card-title\">\n            <a href=\"/posts/suporte-para-prateleira-mao-francesa\">Suportes para Prateleira Mão Francesa</a>\n          </h5>\n        </div>\n      </div>\n    </div>\n    \n  </div>\n  <p style=\"text-align:center; margin-top:25px\">\n    <a onmouseover=\"this.style.opacity='0.8'\" onmouseout=\"this.style.opacity='1';\" href=\"/blog\" style=\"padding:10px; background:#007FBB; border-radius:10px;color:#fff;text-decoration:none\">\n      <span>Confira Mais Dicas</span>\n    </a>\n  <p>\n</div>"
     }
   ]
 }

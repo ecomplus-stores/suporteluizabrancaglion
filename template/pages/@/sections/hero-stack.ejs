@@ -1,0 +1,59 @@
+<% if (Array.isArray(opt.banners) && opt.banners.length) { %>
+  <div class="hero-stack<%= opt.sticky === false ? ' hero-stack--static' : '' %>">
+    <% for (let i = 0; i < opt.banners.length; i++) { %>
+      <%
+      const banner = opt.banners[i]
+      if (!banner || !banner.img) continue
+      const src = path => (path && path.startsWith('/') ? (_.assetsPrefix || '') + path : path)
+      const isFirst = i === 0
+      %>
+      <section class="hero-stack__slide">
+        <picture>
+          <% if (banner.mobile_img) { %>
+            <source media="(orientation: portrait)" srcset="<%= src(banner.mobile_img) %>">
+          <% } %>
+          <img
+            class="hero-stack__img"
+            src="<%= src(banner.img) %>"
+            alt="<%= banner.alt || banner.title || '' %>"
+            <% if (isFirst) { %>
+              fetchpriority="high"
+            <% } else { %>
+              loading="lazy"
+            <% } %>
+            decoding="async"
+          >
+        </picture>
+        <div class="hero-stack__shade" aria-hidden="true"></div>
+        <div class="hero-stack__content">
+          <% if (banner.title) { %>
+            <p class="hero-stack__label"><%= banner.title %></p>
+          <% } %>
+          <% if (banner.heading) { %>
+            <<%= isFirst ? 'h1' : 'h2' %> class="hero-stack__heading"><%= banner.heading %></<%= isFirst ? 'h1' : 'h2' %>>
+          <% } %>
+          <% if (banner.link) { %>
+            <a class="hero-stack__btn" href="<%= banner.link %>">
+              <%= banner.button_text || 'Descobrir' %>
+            </a>
+          <% } %>
+        </div>
+        <% if (banner.link) { %>
+          <a class="hero-stack__overlay-link" href="<%= banner.link %>" tabindex="-1" aria-hidden="true"></a>
+        <% } %>
+      </section>
+    <% } %>
+  </div>
+  <script>
+    (function () {
+      var header = document.getElementById('header')
+      if (!header || getComputedStyle(header).position === 'static') return
+      var setHeight = function () {
+        document.documentElement.style.setProperty('--hero-header-h', header.offsetHeight + 'px')
+      }
+      setHeight()
+      window.addEventListener('resize', setHeight)
+      window.addEventListener('load', setHeight)
+    }())
+  </script>
+<% } %>

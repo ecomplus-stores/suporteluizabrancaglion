@@ -1,12 +1,6 @@
 {
   "title": "Dúvidas frequentes",
-  "meta_title": "Dúvidas frequentes",
-  "meta_description": "Dúvidas frequentes",
-  "body": "### Como fazer a primeira compra?",
-  "sections": [
-    {
-      "type": "extra-page",
-      "enabled": true
-    }
-  ]
+  "meta_title": "Dúvidas frequentes · AURÈLE",
+  "meta_description": "Respostas sobre pedidos, pagamento, entrega e trocas na AURÈLE.",
+  "body": "### Como faço minha primeira compra?\nEscolha a peça, selecione o tamanho e clique em **Comprar**. Na primeira compra, use o cupom **BEMVINDA10** e ganhe 10% de desconto.\n\n### Quais são as formas de pagamento?\nCartão de crédito em até 3x sem juros, Pix e boleto bancário.\n\n### Qual o prazo de entrega?\nPedidos aprovados até 14h são postados no mesmo dia útil. O prazo de entrega aparece no carrinho ao informar o CEP.\n\n### Como sei qual é o meu tamanho?\nNa página de cada produto há um **Guia de tamanhos** com as medidas de busto, cintura e quadril. Em dúvida entre dois tamanhos, escolha o maior.\n\n### Posso trocar uma peça?\nSim. A primeira troca é grátis em até 30 dias. Veja a página **Trocas e devoluções**."
 }

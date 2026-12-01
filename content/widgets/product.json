@@ -3,12 +3,12 @@
   "active": true,
   "desktopOnly": false,
   "options": {
-    "buyText": "adicionar ao carrinho",
+    "buyText": "Comprar",
     "buy": "",
     "strHasQuantitySelector": "true",
-    "strHasPromotionTimer": "true",
-    "lowQuantityToWarn": 200000,
+    "strHasPromotionTimer": "",
+    "lowQuantityToWarn": 3,
     "maxVariationOptionsBtns": 10,
-    "quoteInfo": "https://wa.me/5531971348155"
+    "quoteInfo": ""
   }
 }

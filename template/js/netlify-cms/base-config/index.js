@@ -9,6 +9,119 @@ import getWidgets from "@ecomplus/storefront-template/template/js/netlify-cms/ba
 export default options => {
   options.sections = getSections(options).concat([
     {
+        label: "Banners tela cheia",
+        name: "hero-stack",
+        widget: "object",
+        icon: "https://api.iconify.design/bi:aspect-ratio.svg",
+        fields: [
+            {
+                label: "Empilhar ao rolar",
+                name: "sticky",
+                widget: "boolean",
+                default: true,
+                hint: "Cada banner fica fixo e o próximo sobe por cima"
+            },
+            {
+                label: "Banners",
+                name: "banners",
+                widget: "list",
+                fields: [
+                    {
+                        label: "Imagem desktop",
+                        name: "img",
+                        widget: "image",
+                        hint: "Horizontal, 1920x1080 px, sem texto na imagem"
+                    },
+                    {
+                        label: "Imagem mobile",
+                        name: "mobile_img",
+                        widget: "image",
+                        required: false,
+                        hint: "Vertical, 1080x1920 px"
+                    },
+                    {
+                        label: "Texto pequeno",
+                        name: "title",
+                        widget: "string",
+                        required: false
+                    },
+                    {
+                        label: "Título grande",
+                        name: "heading",
+                        widget: "string",
+                        required: false
+                    },
+                    {
+                        label: "Texto do botão",
+                        name: "button_text",
+                        widget: "string",
+                        required: false,
+                        default: "Descobrir"
+                    },
+                    {
+                        label: "Link",
+                        name: "link",
+                        widget: "string",
+                        required: false
+                    },
+                    {
+                        label: "Descrição da imagem (alt)",
+                        name: "alt",
+                        widget: "string",
+                        required: false
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        label: "Banners verticais lado a lado",
+        name: "banners-split",
+        widget: "object",
+        icon: "https://api.iconify.design/bi:layout-split.svg",
+        fields: [
+            {
+                label: "Banners",
+                name: "banners",
+                widget: "list",
+                hint: "Use 2 banners",
+                fields: [
+                    {
+                        label: "Imagem",
+                        name: "img",
+                        widget: "image",
+                        hint: "Vertical 2:3, 1200x1800 px, sem texto na imagem"
+                    },
+                    {
+                        label: "Título",
+                        name: "title",
+                        widget: "string",
+                        required: false
+                    },
+                    {
+                        label: "Texto do botão",
+                        name: "button_text",
+                        widget: "string",
+                        required: false,
+                        default: "Ver tudo"
+                    },
+                    {
+                        label: "Link",
+                        name: "link",
+                        widget: "string",
+                        required: false
+                    },
+                    {
+                        label: "Descrição da imagem (alt)",
+                        name: "alt",
+                        widget: "string",
+                        required: false
+                    }
+                ]
+            }
+        ]
+    },
+    {
         label: "Grid de Avaliações",
         name: "review-carousel",
         widget: "object",

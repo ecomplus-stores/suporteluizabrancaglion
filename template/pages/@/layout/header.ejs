@@ -56,7 +56,33 @@ const hasAllDepartments = header.menu_all_departments
 
 <div class="top-bar">
   <% if (header.marketing_stripe) { %>
-    <% if (header.marketing_stripe.text) { %>
+    <% if (header.marketing_stripe.text && header.marketing_stripe.text.includes('|')) { %>
+      <%
+      // faixa rolante: mensagens separadas por "|" no texto da faixa
+      const stripeMsgs = header.marketing_stripe.text.split('|').map(t => t.trim()).filter(Boolean)
+      const stripeTag = header.marketing_stripe.link ? 'a' : 'div'
+      %>
+      <<%= stripeTag %>
+        class="top-bar__countdown top-bar__marquee"
+        style="<%= marketingStripeStyle %>"
+        <% if (header.marketing_stripe.link) { %>
+          href="<%= header.marketing_stripe.link %>"
+        <% } %>
+        aria-label="<%= stripeMsgs.join(' · ') %>"
+      >
+        <span class="top-bar__marquee-track" aria-hidden="true">
+          <% for (let half = 0; half < 2; half++) { %>
+            <span class="top-bar__marquee-group">
+              <% for (let rep = 0; rep < 3; rep++) { %>
+                <% stripeMsgs.forEach(msg => { %>
+                  <span class="top-bar__marquee-item"><%= msg %></span>
+                <% }) %>
+              <% } %>
+            </span>
+          <% } %>
+        </span>
+      </<%= stripeTag %>>
+    <% } else if (header.marketing_stripe.text) { %>
       <% if (header.marketing_stripe.link) { %>
         <a
           class="top-bar__countdown"

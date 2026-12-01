@@ -1,19 +1,18 @@
 {
   "shipping": {
     "show": true,
-    "text": "Entregamos só para SP",
-    "link": "abrir.link/THEqJ"
+    "text": "Frete grátis acima de R$ 1.500"
   },
   "installments": {
     "show": true,
-    "text": "Parcele sem juros"
+    "text": "Até 3x sem juros"
   },
   "exchange": {
     "show": true,
-    "text": "Não gostou? A primeira troca é gratuita"
+    "text": "Primeira troca grátis em até 30 dias"
   },
   "promo": {
     "show": true,
-    "text": "Diferentes promoções ao longo do ano!"
+    "text": "Embalagem presente em todos os pedidos"
   }
 }

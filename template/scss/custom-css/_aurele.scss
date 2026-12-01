@@ -1,0 +1,1071 @@
+/* ===== AURÈLE: identidade visual ===== */
+$aurele-ink: #141414;
+$aurele-paper: #f7f4ef;
+$aurele-line: #e4dfd7;
+$aurele-muted: #6f6a63;
+$aurele-bronze: #8c7355;
+$aurele-serif: 'Bodoni Moda', 'Didot', 'Bodoni MT', Georgia, serif;
+
+body {
+  color: $aurele-ink;
+  background: #fff;
+  letter-spacing: .01em;
+}
+
+h1, h2, h3, h4, h5,
+.h1, .h2, .h3, .h4, .h5,
+.page-title__head,
+.products-carousel__title,
+.hero-stack__heading,
+.banners-split__title,
+.footer__store {
+  font-family: $aurele-serif;
+  font-weight: 400;
+}
+
+a {
+  color: $aurele-ink;
+}
+a:hover {
+  color: $aurele-bronze;
+}
+
+/* cantos retos, sem sombra */
+.btn,
+.form-control,
+.card,
+.custom-select,
+.badge,
+.modal-content,
+.dropdown-menu,
+.toast,
+.alert,
+.product-card,
+.product-card__pictures img {
+  border-radius: 0 !important;
+}
+.shadow,
+.shadow-sm {
+  box-shadow: none !important;
+}
+
+.btn {
+  text-transform: uppercase;
+  letter-spacing: .14em;
+  font-size: .78rem;
+  font-weight: 500;
+  padding: .85rem 1.6rem;
+}
+.btn-lg {
+  font-size: .82rem;
+  padding: 1rem 2rem;
+}
+.btn-primary,
+.btn-success {
+  background: $aurele-ink !important;
+  border-color: $aurele-ink !important;
+  color: #fff !important;
+}
+.btn-primary:hover,
+.btn-success:hover {
+  background: #000 !important;
+  border-color: #000 !important;
+}
+.btn-outline-primary,
+.btn-outline-secondary {
+  color: $aurele-ink !important;
+  border-color: $aurele-ink !important;
+  background: transparent !important;
+}
+.btn-outline-primary:hover,
+.btn-outline-secondary:hover {
+  color: #fff !important;
+  background: $aurele-ink !important;
+}
+
+/* ----- faixa superior ----- */
+.top-bar__countdown {
+  font-size: .66rem !important;
+  font-weight: 400;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  padding: .6rem 1rem !important;
+}
+.top-bar__nav {
+  display: none !important;
+}
+.top-bar__marquee {
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+  padding: .55rem 0 !important;
+  text-decoration: none !important;
+}
+.top-bar__marquee-track {
+  display: inline-flex;
+  animation: aurele-marquee 40s linear infinite;
+  will-change: transform;
+}
+.top-bar__marquee:hover .top-bar__marquee-track {
+  animation-play-state: paused;
+}
+.top-bar__marquee-group {
+  display: inline-flex;
+  flex-shrink: 0;
+}
+.top-bar__marquee-item {
+  padding: 0 2.2rem;
+  position: relative;
+}
+.top-bar__marquee-item::after {
+  content: '';
+  position: absolute;
+  right: -2px;
+  top: 50%;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: .5;
+  transform: translateY(-50%);
+}
+@keyframes aurele-marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .top-bar__marquee-track {
+    animation-duration: 120s;
+  }
+}
+@media (max-width: 767px) {
+  .top-bar__marquee-track {
+    animation-duration: 28s;
+  }
+  .top-bar__marquee-item {
+    padding: 0 1.4rem;
+  }
+}
+
+/* ----- cabeçalho ----- */
+.header {
+  background: #fff !important;
+  border-bottom: 1px solid $aurele-line;
+}
+.header__logo img {
+  max-height: 34px;
+  width: auto;
+}
+.header__buttons .btn,
+.header__toggler,
+.header__search-btn {
+  color: $aurele-ink !important;
+  background: transparent !important;
+  border: 0 !important;
+  padding: .5rem .6rem;
+}
+.header__buttons .badge {
+  background: $aurele-ink;
+  color: #fff;
+  font-size: .6rem;
+}
+.header__search-input {
+  border: 0;
+  border-bottom: 1px solid $aurele-line;
+  background: transparent;
+  font-size: .85rem;
+}
+.header__search-input:focus {
+  box-shadow: none;
+  border-color: $aurele-ink;
+}
+.header__nav {
+  justify-content: center;
+}
+.header__category {
+  font-size: .72rem !important;
+  font-weight: 500;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: $aurele-ink !important;
+  padding: 1rem 1.1rem !important;
+}
+.header__category:hover {
+  color: $aurele-bronze !important;
+}
+.header__category a {
+  color: inherit !important;
+}
+
+/* menu lateral (mobile) */
+.menu {
+  background: #fff;
+}
+.menu__link,
+.menu__item a {
+  text-transform: uppercase;
+  letter-spacing: .14em;
+  font-size: .78rem;
+  color: $aurele-ink;
+}
+
+/* ----- barra de vantagens ----- */
+.info-bar {
+  background: $aurele-paper;
+  border-top: 1px solid $aurele-line;
+  border-bottom: 1px solid $aurele-line;
+  margin: 0 !important;
+  padding: 1.1rem 0;
+}
+.info-bar__item {
+  color: $aurele-ink;
+}
+.info-bar__text {
+  font-size: .7rem;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.info-bar i,
+.info-bar svg {
+  color: $aurele-bronze;
+}
+
+/* ----- vitrines ----- */
+.products-carousel__title,
+.collection-shelf__title,
+.dynamic-showcase__title {
+  text-align: center;
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  text-transform: none;
+  letter-spacing: .02em;
+  margin: 3.5rem 0 2rem;
+  border: 0;
+}
+.products-carousel__title span,
+.products-carousel__title::before,
+.products-carousel__title::after {
+  background: none !important;
+  border: 0 !important;
+}
+
+.product-card {
+  border: 0 !important;
+  background: transparent;
+  text-align: left;
+  padding: 0 0 1.5rem;
+}
+.product-card__pictures {
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background: $aurele-paper;
+  margin-bottom: .9rem;
+}
+.product-card__picture,
+.product-card__pictures picture,
+.product-card__pictures img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.product-card__pictures img {
+  transition: transform 1s cubic-bezier(.22, 1, .36, 1);
+}
+.product-card:hover .product-card__pictures img {
+  transform: scale(1.04);
+}
+.product-card__name {
+  font-family: inherit;
+  font-size: .8rem !important;
+  font-weight: 400;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: $aurele-ink;
+  margin-bottom: .35rem;
+  min-height: 0;
+}
+.product-card__prices,
+.product-card .prices {
+  align-items: flex-start;
+  text-align: left;
+}
+.product-card .prices__value,
+.product-card .prices__value + span,
+.product-card .prices__compare {
+  font-size: .85rem !important;
+  font-weight: 400;
+}
+.product-card .prices__installments {
+  font-size: .72rem !important;
+  color: $aurele-muted;
+}
+.product-card__buy,
+.product-card .btn {
+  font-size: .68rem;
+  padding: .6rem 1rem;
+}
+.product-card__offer-stamp,
+.product-card__stamps .badge {
+  background: $aurele-ink !important;
+  color: #fff !important;
+  font-size: .62rem;
+  font-weight: 500;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  padding: .35rem .6rem;
+}
+
+.glide__arrow {
+  background: rgba(255, 255, 255, .9) !important;
+  color: $aurele-ink !important;
+  border: 1px solid $aurele-line !important;
+  border-radius: 0 !important;
+}
+
+/* ----- página de produto ----- */
+.product__name {
+  font-family: $aurele-serif;
+  font-weight: 400;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+}
+.product__sku,
+.product__info small {
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  font-size: .7rem;
+  color: $aurele-muted;
+}
+.product__variations .btn,
+.variations__option {
+  min-width: 2.8rem;
+  border-radius: 0 !important;
+  font-size: .78rem;
+  letter-spacing: .06em;
+}
+
+/* ----- rodapé ----- */
+.footer {
+  background: $aurele-paper;
+  border-top: 1px solid $aurele-line;
+  color: $aurele-ink;
+}
+.footer__title {
+  font-size: .72rem;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+.footer__store {
+  font-size: 1.6rem;
+  letter-spacing: .3em;
+  text-transform: uppercase;
+}
+.footer a {
+  color: $aurele-ink;
+}
+.footer__credits {
+  font-size: .7rem;
+  letter-spacing: .08em;
+  color: $aurele-muted;
+}
+
+/* ajustes nos banners de tela cheia para a marca */
+.hero-stack__heading {
+  text-transform: none;
+  letter-spacing: .04em;
+  font-size: clamp(2.4rem, 6.5vw, 5.5rem);
+}
+.banners-split__title {
+  text-transform: none;
+  letter-spacing: .04em;
+}
+
+/* ===== mobile primeiro ===== */
+.header__toggler,
+.header__toggler-icon {
+  color: $aurele-ink !important;
+}
+.header__buttons .badge,
+.header__buttons [class*=badge],
+.cart-count {
+  min-width: 1.05rem;
+  height: 1.05rem;
+  line-height: 1.05rem;
+  padding: 0 .25rem;
+  border-radius: 50% !important;
+  font-size: .58rem !important;
+}
+@media (max-width: 991px) {
+  .header__row {
+    position: relative;
+    min-height: 56px;
+  }
+  .header__logo-block {
+    position: absolute !important;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: auto !important;
+    flex: none !important;
+    padding: 0 !important;
+    z-index: 1;
+  }
+  .header__logo img {
+    max-height: 22px;
+  }
+  .header__buttons-block {
+    margin-left: auto;
+  }
+  .header__buttons .btn {
+    padding: .45rem .4rem;
+  }
+  .header__search {
+    margin-top: .5rem !important;
+  }
+  .info-bar {
+    padding: .8rem 0;
+  }
+  .info-bar__text {
+    font-size: .62rem;
+    letter-spacing: .1em;
+  }
+  .products-carousel__title,
+  .collection-shelf__title,
+  .dynamic-showcase__title {
+    margin: 2.5rem 0 1.25rem;
+  }
+  .product-card__name {
+    font-size: .7rem !important;
+    letter-spacing: .04em;
+  }
+  .hero-stack__content {
+    bottom: 9vh;
+    gap: 1rem;
+  }
+  .whatsapp-link {
+    transform: scale(.78);
+    transform-origin: bottom right;
+  }
+}
+
+/* categorias lado a lado também no celular */
+.banners-split {
+  grid-template-columns: repeat(2, 1fr);
+}
+@media (max-width: 767px) {
+  .banners-split__content {
+    bottom: 1.1rem;
+    gap: .5rem;
+  }
+  .banners-split__title {
+    font-size: 1.15rem;
+  }
+  .banners-split__btn {
+    font-size: .6rem;
+    letter-spacing: .14em;
+  }
+}
+
+/* preço à vista visível (o CSS antigo da loja escondia) */
+.prices__value {
+  display: block !important;
+  font-weight: 500;
+}
+.product-card .prices__value {
+  font-size: .9rem !important;
+  color: $aurele-ink;
+}
+.product__prices .prices__value,
+.product .prices__value {
+  font-size: 1.4rem !important;
+}
+.prices__installments,
+.prices__installments span {
+  color: $aurele-muted;
+}
+
+/* foto do card ocupando a coluna toda */
+.product-card__link,
+.product-card__pictures,
+.product-card__picture,
+.product-card__pictures picture {
+  display: block;
+  width: 100%;
+}
+.product-card__pictures img {
+  width: 100% !important;
+  max-width: none !important;
+  height: 100% !important;
+  object-fit: cover;
+}
+
+/* ===== Produtos no estilo Saint Germain ===== */
+$aurele-sans: 'Jost', 'Inter', system-ui, sans-serif;
+$aurele-red: #8b1a1a;
+
+body,
+.btn,
+.form-control,
+.product-card__name,
+.product__name {
+  font-family: $aurele-sans;
+}
+
+/* --- card --- */
+.product-card {
+  background: #f5f5f5 !important;
+  padding: 0 0 1.25rem !important;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.product-card__pictures {
+  margin-bottom: 1rem;
+  background: #f5f5f5;
+}
+.product-card__name {
+  font-size: .95rem !important;
+  font-weight: 300 !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  line-height: 1.45;
+  padding: 0 1rem;
+  margin-bottom: .6rem;
+  color: #333;
+}
+.product-card__prices,
+.product-card .prices {
+  padding: 0 1rem;
+}
+.product-card .prices__compare {
+  order: 1;
+  font-size: .82rem !important;
+  color: #8a8a8a;
+}
+.product-card .prices__value {
+  order: 2;
+  font-size: 1.05rem !important;
+  font-weight: 600 !important;
+  color: #111;
+}
+.product-card .prices__installments,
+.product-card .prices__installments span {
+  order: 3;
+  font-size: .76rem !important;
+  color: $aurele-red !important;
+  margin-top: .35rem;
+}
+.product-card__buy {
+  margin: 1rem 1rem 0;
+  align-self: flex-start;
+}
+.product-card__buy .btn,
+.product-card .btn-primary {
+  font-family: $aurele-sans;
+  text-transform: none;
+  letter-spacing: .02em;
+  font-size: .9rem;
+  font-weight: 400;
+  padding: .6rem 1.4rem;
+}
+.product-card__offer-stamp,
+.product-card__stamps .badge {
+  top: .75rem !important;
+  left: .75rem !important;
+  right: auto !important;
+  background: #000 !important;
+  font-family: $aurele-sans;
+  font-size: .72rem !important;
+  letter-spacing: .04em;
+  padding: .3rem .55rem;
+}
+@media (max-width: 767px) {
+  .product-card__name {
+    font-size: .82rem !important;
+    padding: 0 .7rem;
+  }
+  .product-card__prices,
+  .product-card .prices {
+    padding: 0 .7rem;
+  }
+  .product-card__buy {
+    margin: .8rem .7rem 0;
+  }
+}
+
+/* --- página de produto --- */
+.product__name {
+  font-family: $aurele-sans !important;
+  font-weight: 600 !important;
+  font-size: 1.5rem !important;
+  line-height: 1.45;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.product__sku {
+  font-size: .78rem !important;
+  color: #666;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.product__prices .prices__value,
+.product .prices--big .prices__value {
+  font-size: 1.6rem !important;
+  font-weight: 600 !important;
+  color: #111;
+}
+.product .prices__compare {
+  color: #8a8a8a;
+  font-size: .95rem !important;
+}
+.product .prices__installments,
+.product .prices__installments span {
+  color: $aurele-red !important;
+  font-size: .85rem;
+}
+.variations__grid-title {
+  font-family: $aurele-sans;
+  font-size: .85rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+}
+.variations__grid:not(.variations__grid--colors) .variations__option {
+  background: #fff !important;
+  border: 1px solid #cfcfcf !important;
+  color: #111 !important;
+  min-width: 3rem;
+  height: 3rem;
+  font-size: .85rem;
+}
+.variations__option--selected,
+.variations__option.active {
+  border-color: #000 !important;
+  box-shadow: inset 0 0 0 1px #000;
+}
+.product__buy .btn,
+.product__sticky-buy .btn {
+  font-family: $aurele-sans;
+  text-transform: none !important;
+  letter-spacing: .02em !important;
+  font-size: 1.05rem !important;
+  font-weight: 400;
+  background: #000 !important;
+  border-color: #000 !important;
+}
+.quantity-selector__input {
+  border-color: #cfcfcf;
+}
+/* tira o que não existe na Saint Germain */
+.product__share,
+.share-buttons,
+[class*=sharing],
+.offers-notification,
+.product__short-stock {
+  display: none !important;
+}
+.product__favorite {
+  display: flex;
+  justify-content: center;
+}
+
+/* abas da página de produto */
+.aur-acc {
+  max-width: 720px;
+  margin: 1rem auto 2.5rem;
+}
+.aur-acc__item {
+  border-bottom: 1px solid #e3e3e3;
+}
+.aur-acc__item summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  padding: 1.1rem 0;
+  font-family: $aurele-sans;
+  font-size: .92rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: .02em;
+}
+.aur-acc__item summary::-webkit-details-marker {
+  display: none;
+}
+.aur-acc__item summary::after {
+  content: '+';
+  margin-left: auto;
+  font-size: 1.2rem;
+  font-weight: 300;
+}
+.aur-acc__item[open] summary::after {
+  content: '–';
+}
+.aur-acc__body {
+  padding: 0 0 1.25rem;
+  font-size: .9rem;
+  color: #444;
+  line-height: 1.65;
+}
+.aur-sizes {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: .75rem;
+  font-size: .85rem;
+}
+.aur-sizes th,
+.aur-sizes td {
+  border-bottom: 1px solid #ececec;
+  padding: .5rem .25rem;
+  text-align: center;
+}
+.aur-sizes th {
+  font-weight: 500;
+}
+.product-description h2,
+.product-description .h2,
+.product-description__title {
+  font-family: $aurele-sans;
+  font-size: 1rem;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+/* rodapé: ícones na cor da marca */
+.footer i,
+.footer a i {
+  color: $aurele-ink !important;
+}
+
+/* card: botão Comprar e favorito sempre visíveis (no celular não existe hover) */
+.product-card section {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.product-card__buy,
+.product-card__buy.fade {
+  opacity: 1 !important;
+  visibility: visible !important;
+  position: static !important;
+  transform: none !important;
+  margin-top: auto !important;
+  padding-top: 1rem;
+}
+.product-card__buy .btn {
+  width: auto;
+  display: inline-block;
+}
+.product-card__favorite,
+.product-card__favorite.fade {
+  opacity: 1 !important;
+  position: absolute !important;
+  top: .6rem;
+  right: .6rem;
+  left: auto !important;
+  width: 2.4rem;
+  height: 2.4rem;
+  padding: 0 !important;
+  border-radius: 50% !important;
+  background: #fff !important;
+  color: #111 !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+.product-card__favorite i {
+  margin: 0 !important;
+}
+
+/* produto: preço antes do parcelamento, como na Saint Germain */
+.product .prices {
+  display: flex;
+  flex-direction: column;
+}
+.product .prices__value {
+  order: 1 !important;
+}
+.product .prices__compare {
+  order: 2 !important;
+}
+.product .prices__value + span,
+.product .prices__installments {
+  order: 3 !important;
+}
+
+/* quantidade + Comprar lado a lado, mesma altura */
+.quantity-selector__item {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+}
+.quantity-selector__btn-container {
+  flex: 0 0 132px;
+  max-width: 132px;
+  margin: 0 !important;
+  display: flex;
+  flex-wrap: nowrap;
+  border: 1px solid #cfcfcf;
+}
+.quantity-selector__btn-container .btn,
+.quantity-selector__btn-container .btn-link {
+  flex: 0 0 40px;
+  max-width: 40px;
+  padding: 0 !important;
+  background: #fff !important;
+  color: #111 !important;
+  border: 0 !important;
+}
+.quantity-selector__input {
+  flex: 1 1 auto;
+  max-width: none;
+  border: 0 !important;
+  text-align: center;
+  font-size: 1rem;
+  height: auto;
+}
+.quantity-selector__label {
+  flex: 1 1 auto;
+}
+.quantity-selector__label .btn {
+  width: 100%;
+  height: 100%;
+  min-height: 3.2rem;
+}
+
+/* sem compartilhar e sem descrição repetida */
+.btn.share,
+div:has(> .btn.share) {
+  display: none !important;
+}
+.product__info {
+  display: none !important;
+}
+
+.product-card__buy .btn {
+  white-space: nowrap;
+}
+.product-card__buy .btn i {
+  display: inline-block;
+  margin-right: .35rem !important;
+}
+
+/* cabeçalho do carrinho/checkout */
+.app__header {
+  background: #fff !important;
+  border-bottom: 1px solid $aurele-line;
+  padding: .9rem 0 !important;
+  text-align: center;
+}
+.app__logo {
+  max-height: 26px !important;
+  width: auto !important;
+}
+.app__contact {
+  font-size: .78rem;
+  color: $aurele-muted;
+}
+.app__contact span + span + span {
+  display: none;
+}
+@media (max-width: 575px) {
+  .app__contact {
+    display: none;
+  }
+}
+
+/* ===== barra de vantagens: largura total, branco e preto ===== */
+.info-bar {
+  max-width: none !important;
+  width: 100%;
+  background: #fff !important;
+  border-top: 1px solid #ececec;
+  border-bottom: 1px solid #ececec;
+  padding: 1.4rem 0 !important;
+}
+.info-bar .container {
+  max-width: 1320px;
+}
+.info-bar__nav {
+  justify-content: space-between;
+  flex-wrap: nowrap;
+}
+.info-bar__nav > [class*=col] {
+  flex: 1 1 0;
+  max-width: none;
+  display: flex;
+  justify-content: center;
+}
+.info-bar__item {
+  display: flex;
+  align-items: center;
+  color: $aurele-ink !important;
+  text-decoration: none !important;
+}
+.info-bar .rounded-icon {
+  background: transparent !important;
+  border: 0 !important;
+  width: auto !important;
+  height: auto !important;
+  padding: 0 !important;
+}
+.info-bar i,
+.info-bar .rounded-icon i {
+  color: $aurele-ink !important;
+  font-size: 1.35rem;
+}
+.info-bar__text {
+  font-family: $aurele-sans;
+  font-size: .74rem !important;
+  font-weight: 400;
+  letter-spacing: .12em !important;
+  color: $aurele-ink;
+  line-height: 1.4;
+}
+@media (max-width: 991px) {
+  .info-bar {
+    padding: 0 !important;
+  }
+  .info-bar__nav {
+    flex-wrap: wrap;
+  }
+  .info-bar__nav > [class*=col] {
+    flex: 0 0 50%;
+    justify-content: flex-start;
+    padding: .9rem .9rem;
+    border-bottom: 1px solid #f0f0f0;
+  }
+  .info-bar__nav > [class*=col]:nth-child(odd) {
+    border-right: 1px solid #f0f0f0;
+  }
+  .info-bar i,
+  .info-bar .rounded-icon i {
+    font-size: 1.1rem;
+  }
+  .info-bar__text {
+    font-size: .62rem !important;
+    letter-spacing: .08em !important;
+  }
+}
+
+/* bolinhas de cor nos cards */
+.aur-swatches {
+  display: flex;
+  gap: .45rem;
+  padding: 0 1rem .7rem;
+}
+.aur-swatches__item {
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, .18);
+  padding: 0;
+  cursor: pointer;
+  box-shadow: inset 0 0 0 2px #f5f5f5;
+}
+.aur-swatches__item.is-active,
+.aur-swatches__item:hover {
+  border-color: #111;
+}
+@media (max-width: 767px) {
+  .aur-swatches {
+    padding: 0 .7rem .6rem;
+    gap: .35rem;
+  }
+  .aur-swatches__item {
+    width: 1.3rem;
+    height: 1.3rem;
+  }
+}
+
+/* bolinhas de cor na página de produto */
+.variations__grid--colors .variations__option {
+  width: 2.6rem !important;
+  min-width: 0 !important;
+  height: 2.6rem !important;
+  border-radius: 50% !important;
+  font-size: 0 !important;
+  color: transparent !important;
+  border: 1px solid rgba(0, 0, 0, .2) !important;
+  box-shadow: inset 0 0 0 3px #fff;
+  margin: 0 .5rem .5rem 0;
+}
+.variations__grid--colors .variations__option--selected {
+  border: 2px solid #000 !important;
+}
+
+/* ===== fotos maiores na vitrine ===== */
+.product-card__pictures {
+  aspect-ratio: 2 / 3;
+}
+@media (max-width: 767px) {
+  .retail-grid .container,
+  .collection-shelf .container,
+  .recommended-products .container,
+  .related-products .container {
+    padding-left: 6px !important;
+    padding-right: 6px !important;
+    max-width: none;
+  }
+  .retail-grid .row {
+    margin-left: -3px !important;
+    margin-right: -3px !important;
+  }
+  .retail-grid .row > [class*=col-] {
+    padding-left: 3px !important;
+    padding-right: 3px !important;
+    margin-bottom: 6px;
+  }
+  .products-carousel .glide__slide {
+    padding: 0 3px !important;
+  }
+}
+@media (min-width: 768px) {
+  .retail-grid .row > [class*=col-] {
+    padding-left: 6px;
+    padding-right: 6px;
+    margin-bottom: 12px;
+  }
+}
+
+/* títulos sempre em preto */
+.page-title__head,
+.page-title__head h1,
+.page-title h1,
+.cart__title,
+.app h1,
+.app .h1 {
+  color: $aurele-ink !important;
+}
+.page-title__head h1::before,
+.cart__title::before {
+  color: #c9c9c9 !important;
+}
+
+/* foto do card com altura livre (o tema fixava 180px) */
+.product-card__pictures {
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: 2 / 3;
+  position: relative;
+}
+.product-card__pictures .product-card__picture,
+.product-card__pictures picture {
+  position: absolute !important;
+  inset: 0;
+  height: 100% !important;
+}
+.product-card__pictures img {
+  height: 100% !important;
+  max-height: none !important;
+  width: 100% !important;
+  object-fit: cover;
+}
+
+.variations__grid--colors .variations__option {
+  padding: 0 !important;
+  flex: 0 0 auto;
+  max-width: 2.6rem !important;
+}

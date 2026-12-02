@@ -68,6 +68,7 @@ const hasAllDepartments = header.menu_all_departments
         <% if (header.marketing_stripe.link) { %>
           href="<%= header.marketing_stripe.link %>"
         <% } %>
+        role="marquee"
         aria-label="<%= stripeMsgs.join(' · ') %>"
       >
         <span class="top-bar__marquee-track" aria-hidden="true">

@@ -539,7 +539,7 @@ body,
 .product-card .prices__compare {
   order: 1;
   font-size: .82rem !important;
-  color: #8a8a8a;
+  color: #666;
 }
 .product-card .prices__value {
   order: 2;
@@ -975,8 +975,8 @@ div:has(> .btn.share) {
     gap: .35rem;
   }
   .aur-swatches__item {
-    width: 1.3rem;
-    height: 1.3rem;
+    width: 1.5rem;
+    height: 1.5rem;
   }
 }
 

@@ -83,3 +83,25 @@ new MutationObserver(() => {
   clearTimeout(window.__aurSwatchTimer)
   window.__aurSwatchTimer = setTimeout(aurScanCards, 150)
 }).observe(document.body, { childList: true, subtree: true })
+
+
+// ----- acessibilidade: nomes que o tema não coloca -----
+;(function aurA11y () {
+  var fix = function () {
+    document.querySelectorAll('.quantity-selector__item').forEach(function (box) {
+      var btns = box.querySelectorAll('button')
+      if (btns[0] && !btns[0].getAttribute('aria-label')) btns[0].setAttribute('aria-label', 'Diminuir quantidade')
+      if (btns[1] && !btns[1].getAttribute('aria-label')) btns[1].setAttribute('aria-label', 'Aumentar quantidade')
+      var input = box.querySelector('input')
+      if (input && !input.getAttribute('aria-label')) input.setAttribute('aria-label', 'Quantidade')
+    })
+    document.querySelectorAll('iframe[name^="E-Com Plus Passport"]:not([title])').forEach(function (fr) {
+      fr.setAttribute('title', 'Login da loja')
+    })
+  }
+  var timer
+  var schedule = function () { clearTimeout(timer); timer = setTimeout(fix, 200) }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', schedule)
+  else schedule()
+  new MutationObserver(schedule).observe(document.documentElement, { childList: true, subtree: true })
+})()

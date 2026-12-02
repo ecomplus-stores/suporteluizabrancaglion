@@ -49,6 +49,76 @@
       "collection_id": "6b0edff2568e83312566ffc4:categories:Novidades:/novidades"
     },
     {
+      "type": "video-shelf",
+      "title": "Veja em movimento",
+      "videos": [
+        {
+          "video": "https://videos.pexels.com/video-files/8477507/8477507-hd_720_1280_24fps.mp4",
+          "poster": "https://images.pexels.com/videos/8477507/pexels-photo-8477507.jpeg?auto=compress&w=480",
+          "title": "Blazer Alfaiataria Lã Fria",
+          "price": "R$ 1.890,00",
+          "link": "/blazer-alfaiataria-la-fria",
+          "button_text": "Comprar"
+        },
+        {
+          "video": "https://videos.pexels.com/video-files/5822802/5822802-sd_360_640_25fps.mp4",
+          "poster": "https://images.pexels.com/videos/5822802/pexels-photo-5822802.jpeg?auto=compress&w=480",
+          "title": "Vestido Longo Slip em Cetim",
+          "price": "R$ 1.490,00",
+          "link": "/vestido-longo-slip-em-cetim",
+          "button_text": "Comprar"
+        },
+        {
+          "video": "https://videos.pexels.com/video-files/8439965/8439965-sd_540_960_25fps.mp4",
+          "poster": "https://images.pexels.com/videos/8439965/pexels-photo-8439965.jpeg?auto=compress&w=480",
+          "title": "Conjunto Alfaiataria Areia",
+          "price": "R$ 2.590,00",
+          "link": "/conjunto-alfaiataria-areia",
+          "button_text": "Comprar"
+        },
+        {
+          "video": "https://videos.pexels.com/video-files/5473578/5473578-hd_720_1280_30fps.mp4",
+          "poster": "https://images.pexels.com/videos/5473578/pexels-photo-5473578.jpeg?auto=compress&w=480",
+          "title": "Blusa Seda Decote V",
+          "price": "R$ 890,00",
+          "link": "/blusa-seda-decote-v",
+          "button_text": "Comprar"
+        },
+        {
+          "video": "https://videos.pexels.com/video-files/13801274/13801274-hd_720_1280_24fps.mp4",
+          "poster": "https://images.pexels.com/videos/13801274/adult-beautiful-blond-business-13801274.jpeg?auto=compress&w=480",
+          "title": "Bolsa Tote em Couro",
+          "price": "R$ 2.490,00",
+          "link": "/bolsa-tote-em-couro",
+          "button_text": "Comprar"
+        },
+        {
+          "video": "https://videos.pexels.com/video-files/6372057/6372057-hd_720_1280_30fps.mp4",
+          "poster": "https://images.pexels.com/videos/6372057/pexels-photo-6372057.jpeg?auto=compress&w=480",
+          "title": "Scarpin Bico Fino",
+          "price": "R$ 1.190,00",
+          "link": "/scarpin-bico-fino",
+          "button_text": "Comprar"
+        },
+        {
+          "video": "https://videos.pexels.com/video-files/6335681/6335681-hd_720_1280_24fps.mp4",
+          "poster": "https://images.pexels.com/videos/6335681/pexels-photo-6335681.jpeg?auto=compress&w=480",
+          "title": "Suéter Tricô Grosso",
+          "price": "R$ 990,00",
+          "link": "/sueter-trico-grosso",
+          "button_text": "Comprar"
+        },
+        {
+          "video": "https://videos.pexels.com/video-files/6317863/6317863-sd_506_960_25fps.mp4",
+          "poster": "https://images.pexels.com/videos/6317863/pexels-photo-6317863.jpeg?auto=compress&w=480",
+          "title": "Saia Longa Plissada",
+          "price": "R$ 990,00",
+          "link": "/saia-longa-plissada",
+          "button_text": "Comprar"
+        }
+      ]
+    },
+    {
       "type": "banners-split",
       "banners": [
         {

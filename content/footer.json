@@ -22,28 +22,31 @@
   },
   "stamps": [
     {
-      "src": "/img/uploads/ssl-safe.png",
-      "alt": "Secure connection"
+      "src": "/img/uploads/aurele-compra-segura.svg",
+      "alt": "Compra segura",
+      "width": 150,
+      "height": 40
     },
     {
-      "src": "/img/uploads/pix-106.png"
+      "src": "/img/uploads/pix-106.png",
+      "alt": "Pix"
     }
   ],
   "payment_methods": {
     "bb": false,
-    "visa": false,
+    "visa": true,
     "boleto": true,
     "aura": false,
     "banrisul": false,
-    "elo": false,
-    "hipercard": false,
+    "elo": true,
+    "hipercard": true,
     "hsbc": false,
     "bradesco": false,
     "santander": false,
-    "mastercard": false,
+    "mastercard": true,
     "paypal": false,
     "citibank": false,
-    "mais": true,
+    "mais": false,
     "itau": false
   },
   "credits": "AURÈLE · loja de demonstração"

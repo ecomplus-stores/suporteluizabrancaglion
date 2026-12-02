@@ -122,6 +122,28 @@ export default options => {
         ]
     },
     {
+        label: "Vídeos de produtos (stories)",
+        name: "video-shelf",
+        widget: "object",
+        icon: "https://api.iconify.design/bi:camera-video.svg",
+        fields: [
+            { label: "Título", name: "title", widget: "string", required: false, default: "Veja em movimento" },
+            {
+                label: "Vídeos",
+                name: "videos",
+                widget: "list",
+                fields: [
+                    { label: "Vídeo (.mp4)", name: "video", widget: "file", hint: "Vertical 9:16, curto (até ~15 s) e leve (até ~3 MB). Pode subir o arquivo ou colar o link direto do .mp4" },
+                    { label: "Capa (opcional)", name: "poster", widget: "image", required: false, hint: "Imagem mostrada antes do vídeo carregar" },
+                    { label: "Nome do produto", name: "title", widget: "string", required: false },
+                    { label: "Preço", name: "price", widget: "string", required: false, hint: "Ex.: R$ 1.890,00" },
+                    { label: "Link do produto", name: "link", widget: "string", required: false, hint: "Ex.: /blazer-alfaiataria-la-fria" },
+                    { label: "Texto do botão", name: "button_text", widget: "string", required: false, default: "Comprar" }
+                ]
+            }
+        ]
+    },
+    {
         label: "Grid de Avaliações",
         name: "review-carousel",
         widget: "object",

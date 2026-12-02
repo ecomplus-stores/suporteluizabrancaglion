@@ -1,0 +1,82 @@
+<%
+// Vitrine de vídeos curtos (estilo stories): vídeo mudo em loop + produto com link
+const items = Array.isArray(opt.videos) ? opt.videos.filter(v => v && v.video) : []
+const asset = src => (src && src.startsWith('/')) ? (_.assetsPrefix || '') + src : src
+%>
+<% if (items.length) { %>
+  <section class="video-shelf">
+    <% if (opt.title) { %>
+      <h2 class="video-shelf__title"><%= opt.title %></h2>
+    <% } %>
+    <div class="video-shelf__wrap">
+      <button class="video-shelf__nav video-shelf__nav--prev" type="button" aria-label="Anterior">
+        <i class="i-chevron-left"></i>
+      </button>
+      <div class="video-shelf__track">
+        <% items.forEach(item => { %>
+          <a class="video-shelf__item" href="<%= item.link || 'javascript:;' %>">
+            <span class="video-shelf__media">
+              <video
+                class="video-shelf__video"
+                data-src="<%= asset(item.video) %>"
+                <% if (item.poster) { %>poster="<%= asset(item.poster) %>"<% } %>
+                muted
+                loop
+                playsinline
+                preload="none"
+                aria-label="<%= item.title || '' %>"
+              ></video>
+            </span>
+            <span class="video-shelf__info">
+              <% if (item.title) { %>
+                <span class="video-shelf__name"><%= item.title %></span>
+              <% } %>
+              <% if (item.price) { %>
+                <span class="video-shelf__price"><%= item.price %></span>
+              <% } %>
+              <span class="video-shelf__btn"><%= item.button_text || 'Comprar' %></span>
+            </span>
+          </a>
+        <% }) %>
+      </div>
+      <button class="video-shelf__nav video-shelf__nav--next" type="button" aria-label="Próximo">
+        <i class="i-chevron-right"></i>
+      </button>
+    </div>
+  </section>
+  <script>
+    (function () {
+      var sections = document.querySelectorAll('.video-shelf:not([data-ready])')
+      sections.forEach(function (section) {
+        section.setAttribute('data-ready', '')
+        var track = section.querySelector('.video-shelf__track')
+        var step = function (dir) {
+          var item = track.querySelector('.video-shelf__item')
+          var w = item ? item.getBoundingClientRect().width + 12 : track.clientWidth
+          track.scrollBy({ left: dir * w, behavior: 'smooth' })
+        }
+        section.querySelector('.video-shelf__nav--prev').addEventListener('click', function () { step(-1) })
+        section.querySelector('.video-shelf__nav--next').addEventListener('click', function () { step(1) })
+        var videos = section.querySelectorAll('.video-shelf__video')
+        if (!('IntersectionObserver' in window)) {
+          videos.forEach(function (v) { v.src = v.dataset.src; v.play && v.play().catch(function () {}) })
+          return
+        }
+        // carrega e toca só o que está visível; pausa o que sai da tela
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            var v = entry.target
+            if (entry.isIntersecting) {
+              if (!v.src) { v.src = v.dataset.src }
+              var p = v.play()
+              if (p && p.catch) p.catch(function () {})
+            } else if (!v.paused) {
+              v.pause()
+            }
+          })
+        }, { threshold: 0.4 })
+        videos.forEach(function (v) { io.observe(v) })
+      })
+    })()
+  </script>
+<% } %>

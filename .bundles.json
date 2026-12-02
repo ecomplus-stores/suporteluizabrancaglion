@@ -15,10 +15,10 @@
       "checkout.7e62e519cfef1df78cbe.js.map"
     ],
     "storefront": [
-      "storefront.09aefb78b4cf3c93ccb0.css",
-      "storefront.1022af93f8459b4d7f22.js",
-      "storefront.09aefb78b4cf3c93ccb0.css.map",
-      "storefront.1022af93f8459b4d7f22.js.map"
+      "storefront.50afa0c9638233d9bc37.css",
+      "storefront.ded0f0a763eec83fa5b0.js",
+      "storefront.50afa0c9638233d9bc37.css.map",
+      "storefront.ded0f0a763eec83fa5b0.js.map"
     ],
     "vendors~app-cart": "chunk.db3c3fd4fa9d64d0cce7.js",
     "vendors~app-order": "chunk.18f694f32717b41c8955.js"
